@@ -1,0 +1,9 @@
+bin
+Debug
+Release
+log.txt
+log*
+gmon.out
+core
+config/db_conf*
+!config/db_conf.ini.template
